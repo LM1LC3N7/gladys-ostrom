@@ -8,6 +8,8 @@ API. **Read-only**: nothing is ever changed on your account.
 > written from the official API documentation. Please report what you see
 > (GitHub issues of LM1LC3N7/gladys-ostrom).
 
+Ostrom and its logo are trademarks of Ostrom GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ostrom GmbH.
+
 ## What you get
 
 - **One device per Ostrom contract** (named "Ostrom electricity (contract

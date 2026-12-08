@@ -38,6 +38,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo from the header of https://www.ostrom.de/ (Logo-Inline-Dark.svg); https://www.ostrom.de/press (Pressekit) links the logos, no restriction; "Ostrom ist eine Marke der Ostrom GmbH" read in https://www.ostrom.de/imprint. Existing SimplyDynamic mention kept in THIRD_PARTY_NOTICES.md.
+
 - **Version 0.1.0** set by hand (package, lock, manifest, image tag) when
   leaving the template; the Release workflow owns it from now on.
 - **`gladys_version: ">=5.3.0"`** with `countries: ["DE"]` (Louis' rule of

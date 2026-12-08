@@ -19,6 +19,8 @@ real Ostrom account yet.
 
 Documentation: [English](docs/en.md) · [Français](docs/fr.md).
 
+Ostrom and its logo are trademarks of Ostrom GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ostrom GmbH.
+
 ## Development
 
 ```bash

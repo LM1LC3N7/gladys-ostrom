@@ -9,6 +9,8 @@ compte.
 > été écrite d'après la documentation officielle de l'API. Merci de signaler ce
 > que vous voyez (issues GitHub de LM1LC3N7/gladys-ostrom).
 
+Ostrom et son logo sont des marques d'Ostrom GmbH. Cette intégration est non officielle, sans lien avec Ostrom GmbH ni approuvée par Ostrom GmbH.
+
 ## Ce que vous obtenez
 
 - **Un appareil par contrat Ostrom** (nommé « Ostrom électricité (contrat
