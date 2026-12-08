@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Ostrom (with its trademark notice)
@@ -39,6 +41,7 @@ the notes of the version's GitHub Release.
 - Past quarters without a price (Gladys stopped, Ostrom unavailable) are read
   again, up to 31 days back, at most every 6 hours.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-ostrom/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-ostrom/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-ostrom/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-ostrom/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-ostrom/releases/tag/v0.1.1
